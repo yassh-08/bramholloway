@@ -8,6 +8,9 @@
     name="description"
     content="Official author site of Bram Holloway. Discover Patch Enters the Ring! — a funny illustrated robot sports chapter book for ages 6–9. Download the free printable Ring-Bot Activity Pack!"
   />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <!-- Base URL note: search-and-replace https://yassh-08.github.io/bramholloway/ when a custom domain CNAME is added -->
+  <link rel="canonical" href="https://yassh-08.github.io/bramholloway/" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Patch Enters the Ring! — by Bram Holloway" />
@@ -16,7 +19,8 @@
     content="Small robot. Big bounce. A funny illustrated robot sports chapter book for ages 6–9. Download the free Ring-Bot Activity Pack!"
   />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/cover-book01.webp" />
+  <meta property="og:url" content="https://yassh-08.github.io/bramholloway/" />
+  <meta property="og:image" content="https://yassh-08.github.io/bramholloway/assets/cover-book01.webp" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -25,7 +29,7 @@
     name="twitter:description"
     content="Small robot. Big bounce. A funny illustrated robot sports chapter book for ages 6–9. Download the free Ring-Bot Activity Pack!"
   />
-  <meta name="twitter:image" content="assets/cover-book01.webp" />
+  <meta name="twitter:image" content="https://yassh-08.github.io/bramholloway/assets/cover-book01.webp" />
 
   <!-- Ring-Bot Arena Typography: Barlow Condensed + Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -36,6 +40,128 @@
   />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (SEO & AI Search / GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://yassh-08.github.io/bramholloway/#website",
+        "url": "https://yassh-08.github.io/bramholloway/",
+        "name": "Bram Holloway",
+        "description": "Official author site of Bram Holloway, creator of the Patch & Milo: Ring-Bot Champs illustrated robot-sports chapter book series for ages 6-9.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://yassh-08.github.io/bramholloway/#author"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://yassh-08.github.io/bramholloway/#author",
+        "name": "Bram Holloway",
+        "url": "https://yassh-08.github.io/bramholloway/",
+        "jobTitle": "Children's Chapter Book Author",
+        "description": "Author of funny, fast-paced illustrated robot-sports chapter books for kids ages 6-9 who love tinkering, sports, and underdog stories.",
+        "knowsAbout": [
+          "Children's illustrated chapter books",
+          "STEM stories for kids ages 6-9",
+          "Reluctant reader fiction"
+        ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://yassh-08.github.io/bramholloway/#patch-enters-the-ring",
+        "url": "https://yassh-08.github.io/bramholloway/#book",
+        "name": "Patch Enters the Ring!",
+        "alternateName": "Patch & Milo: Ring-Bot Champs, Book 1: Patch Enters the Ring!",
+        "author": {
+          "@id": "https://yassh-08.github.io/bramholloway/#author"
+        },
+        "isPartOf": {
+          "@type": "BookSeries",
+          "name": "Patch & Milo: Ring-Bot Champs"
+        },
+        "position": 1,
+        "inLanguage": "en",
+        "illustrated": true,
+        "typicalAgeRange": "6-9",
+        "audience": {
+          "@type": "PeopleAudience",
+          "suggestedMinAge": 6,
+          "suggestedMaxAge": 9
+        },
+        "genre": [
+          "Children's Chapter Book",
+          "Humorous Robot & Sports Fiction",
+          "STEM Adventure"
+        ],
+        "image": [
+          "https://yassh-08.github.io/bramholloway/assets/cover-book01.webp",
+          "https://yassh-08.github.io/bramholloway/assets/preview-01.webp",
+          "https://yassh-08.github.io/bramholloway/assets/preview-02.webp",
+          "https://yassh-08.github.io/bramholloway/assets/preview-03.webp"
+        ],
+        "description": "Nine-year-old Milo Vance finds a dusty, scrap-patched pogo-legged robot named Patch hiding behind the school tubas and has one week to prepare for the Oakwood Junior Ring-Bot Cup against Boomhammer. Features 10 fast, funny chapters, 17 black-and-white illustrations, robot diagrams, and Milo's STEM Notebook for ages 6-9 (Grades 1-3)."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://yassh-08.github.io/bramholloway/#faq",
+        "url": "https://yassh-08.github.io/bramholloway/#faq",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://yassh-08.github.io/bramholloway/#website"
+        },
+        "about": {
+          "@id": "https://yassh-08.github.io/bramholloway/#patch-enters-the-ring"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What age group and reading level is Patch Enters the Ring! written for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Patch Enters the Ring! is an illustrated chapter book written for kids ages 6 to 9 (Grades 1 to 3). Its 10 short, fast-paced chapters work well both as an engaging family or classroom read-aloud and as a confidence-building solo chapter book for emerging and reluctant readers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the book include interior illustrations and STEM activities?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Inside the book you will find 17 lively black-and-white illustrations, \"How Patch Works\" robot diagrams, Meet the Bots cards, and Milo's STEM Notebook featuring simple hands-on invention ideas at the end of chapters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Patch Enters the Ring! available in Paperback and Kindle eBook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Patch Enters the Ring! is formatted for both Trade Paperback and Kindle eBook on Amazon. Join the Free Ring-Bot Activity Pack email list on this page to be notified as soon as both editions go live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I download the free printable Patch & Milo Ring-Bot Activity Pack PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter a parent or teacher email address in the Free Printable Gift form on this page to immediately unlock the 3-page US Letter (8.5 x 11 inch) PDF. The pack includes 2 illustrated coloring and story sheets with Milo's STEM Notebook challenges plus a \"Design Your Own Ring-Bot!\" blueprint sheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Patch Enters the Ring! part of a chapter book series?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Patch Enters the Ring! is Book 1 in the Patch & Milo: Ring-Bot Champs series by Bram Holloway. Book 2 is already in development with a brand-new tournament, new rival bots, and bigger workshop inventions."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -76,6 +202,7 @@
         <a href="#specs">Arena Specs</a>
         <a href="#free-pack">Free Activity Pack</a>
         <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
       </nav>
 
       <div class="header-actions">
@@ -110,6 +237,7 @@
           <li><a href="#specs">Arena &amp; STEM Specs</a></li>
           <li><a href="#free-pack">Free Activity Pack</a></li>
           <li><a href="#about">About Bram</a></li>
+          <li><a href="#faq">Parent &amp; Reader FAQ</a></li>
         </ul>
         <a
           href="#free-pack"
@@ -481,6 +609,73 @@
         </aside>
       </div>
     </section>
+
+    <!-- CHAPTER 6: Frequently Asked Questions (Ring-Bot Arena FAQ) -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <span class="mono-eyebrow">PARENT, TEACHER &amp; READER INTEL // FAQ</span>
+          <h2 id="faq-title" class="section-heading">
+            Frequently Asked Questions
+          </h2>
+          <p class="section-subcopy">
+            Quick answers for parents, teachers, librarians, and young Ring-Bot fans about reading level, interior artwork, formats, the free printable STEM pack, and upcoming books in the series.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-card" open>
+            <summary class="faq-question">
+              <span class="faq-q-text">What age group and reading level is Patch Enters the Ring! written for?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Patch Enters the Ring! is an illustrated chapter book written for kids ages 6 to 9 (Grades 1 to 3). Its 10 short, fast-paced chapters work well both as an engaging family or classroom read-aloud and as a confidence-building solo chapter book for emerging and reluctant readers.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-question">
+              <span class="faq-q-text">Does the book include interior illustrations and STEM activities?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Inside the book you will find 17 lively black-and-white illustrations, "How Patch Works" robot diagrams, Meet the Bots cards, and Milo's STEM Notebook featuring simple hands-on invention ideas at the end of chapters.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-question">
+              <span class="faq-q-text">Is Patch Enters the Ring! available in Paperback and Kindle eBook?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Patch Enters the Ring! is formatted for both Trade Paperback and Kindle eBook on Amazon. Join the Free Ring-Bot Activity Pack email list on this page to be notified as soon as both editions go live.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-question">
+              <span class="faq-q-text">How do I download the free printable Patch &amp; Milo Ring-Bot Activity Pack PDF?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Enter a parent or teacher email address in the Free Printable Gift form on this page to immediately unlock the 3-page US Letter (8.5 x 11 inch) PDF. The pack includes 2 illustrated coloring and story sheets with Milo's STEM Notebook challenges plus a "Design Your Own Ring-Bot!" blueprint sheet.</p>
+            </div>
+          </details>
+
+          <details class="faq-card">
+            <summary class="faq-question">
+              <span class="faq-q-text">Is Patch Enters the Ring! part of a chapter book series?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Patch Enters the Ring! is Book 1 in the Patch &amp; Milo: Ring-Bot Champs series by Bram Holloway. Book 2 is already in development with a brand-new tournament, new rival bots, and bigger workshop inventions.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Arena Footer -->
@@ -496,6 +691,7 @@
         <a href="#specs">Arena Specs</a>
         <a href="#free-pack">Free Activity Pack</a>
         <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
       </nav>
     </div>
 
