@@ -4,218 +4,554 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bram Holloway — Patch Enters the Ring! (Illustrated Chapter Book for Ages 6–9)</title>
-  <meta name="description" content="Official author site of Bram Holloway. Discover Patch Enters the Ring! — a funny illustrated robot sports chapter book for ages 6–9. Download the free printable Ring-Bot Activity Pack!" />
+  <meta
+    name="description"
+    content="Official author site of Bram Holloway. Discover Patch Enters the Ring! — a funny illustrated robot sports chapter book for ages 6–9. Download the free printable Ring-Bot Activity Pack!"
+  />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Patch Enters the Ring! — by Bram Holloway" />
-  <meta property="og:description" content="Small robot. Big bounce. A funny illustrated robot sports chapter book for ages 6–9. Download the free Ring-Bot Activity Pack!" />
+  <meta
+    property="og:description"
+    content="Small robot. Big bounce. A funny illustrated robot sports chapter book for ages 6–9. Download the free Ring-Bot Activity Pack!"
+  />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/cover-book01.webp" />
 
-  <!-- Fonts -->
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Patch Enters the Ring! — by Bram Holloway" />
+  <meta
+    name="twitter:description"
+    content="Small robot. Big bounce. A funny illustrated robot sports chapter book for ages 6–9. Download the free Ring-Bot Activity Pack!"
+  />
+  <meta name="twitter:image" content="assets/cover-book01.webp" />
+
+  <!-- Ring-Bot Arena Typography: Barlow Condensed + Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Arena Scoreboard Strip -->
+  <div class="scoreboard-strip" role="region" aria-label="Series highlights">
+    <div class="container scoreboard-inner">
+      <span class="scoreboard-live"><span class="pulse-dot" aria-hidden="true"></span>OAKWOOD JUNIOR RING-BOT CUP</span>
+      <span class="scoreboard-sep" aria-hidden="true">//</span>
+      <span>AGES 6&ndash;9 &middot; GRADES 1&ndash;3</span>
+      <span class="scoreboard-sep" aria-hidden="true">//</span>
+      <span>10 CHAPTERS &middot; 17 B&amp;W ILLUSTRATIONS &middot; STEM NOTEBOOK</span>
+    </div>
+  </div>
+
+  <!-- Sticky Arena Header -->
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#" class="brand">Bram Holloway</a>
+      <a href="#top" class="brand" aria-label="Bram Holloway home">
+        <span class="bot-emblem" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="16" y1="3" x2="16" y2="8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="16" cy="3" r="2" fill="#FFB703" />
+            <rect x="6" y="8" width="20" height="17" rx="5" fill="#132942" stroke="currentColor" stroke-width="2" />
+            <rect x="10" y="13" width="4" height="5" rx="2" fill="#FFB703" />
+            <rect x="18" y="13" width="4" height="5" rx="2" fill="#FFB703" />
+            <path d="M12 21H20" stroke="#3898FF" stroke-width="2" stroke-linecap="round" />
+            <rect x="3" y="13" width="3" height="7" rx="1.5" fill="currentColor" />
+            <rect x="26" y="13" width="3" height="7" rx="1.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">Bram Holloway</span>
+      </a>
+
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#book">The Book</a>
         <a href="#preview">Inside</a>
+        <a href="#specs">Arena Specs</a>
         <a href="#free-pack">Free Activity Pack</a>
         <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#free-pack"
+          class="btn btn-flame btn-sm"
+          data-paperback-cta
+          data-paperback-label="Buy Paperback"
+        >
+          Free Activity Pack
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#book">The Book</a></li>
+          <li><a href="#preview">Peek Inside</a></li>
+          <li><a href="#specs">Arena &amp; STEM Specs</a></li>
+          <li><a href="#free-pack">Free Activity Pack</a></li>
+          <li><a href="#about">About Bram</a></li>
+        </ul>
+        <a
+          href="#free-pack"
+          class="btn btn-flame btn-block"
+          data-paperback-cta
+          data-paperback-label="Buy Paperback on Amazon"
+        >
+          Get Free Ring-Bot Activity Pack
+        </a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section id="book" class="hero">
+  <main id="main">
+    <!-- CHAPTER 1: Arena Spotlight Hero (Dark Surface) -->
+    <section id="book" class="hero-arena" aria-labelledby="hero-title">
+      <div class="arena-grid-overlay" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div class="hero-cover-wrap">
-          <div class="book-frame">
-            <img
-              src="assets/cover-book01.webp"
-              alt="Front cover of Patch Enters the Ring! by Bram Holloway"
-              width="760"
-              height="1216"
-              loading="eager"
-            />
+        <!-- 3D Chapter Book Cover Showcase -->
+        <div class="hero-cover-stage reveal">
+          <div class="cover-pedestal">
+            <span class="corner-chip">BOOK 01 // AGES 6&ndash;9</span>
+            <div class="book-3d">
+              <div class="book-pages-stack" aria-hidden="true"></div>
+              <div class="book-cover-shell">
+                <div class="book-spine-groove" aria-hidden="true"></div>
+                <img
+                  src="assets/cover-book01.webp"
+                  alt="Front cover of Patch Enters the Ring! by Bram Holloway"
+                  width="760"
+                  height="1216"
+                  loading="eager"
+                />
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="hero-copy">
-          <span class="series-badge">Patch &amp; Milo: Ring-Bot Champs &bull; Book 1</span>
-          <h1>Patch Enters the Ring!</h1>
-          <p class="tagline">Small robot. Big bounce.</p>
-          <p class="lead">
+        <!-- Arena Matchup Copy -->
+        <div class="hero-copy reveal">
+          <div class="series-tag">
+            <span class="series-tag-code">SERIES</span>
+            <span>Patch &amp; Milo: Ring-Bot Champs &bull; Book 1</span>
+          </div>
+
+          <h1 id="hero-title" class="arena-display">
+            Patch Enters <span>the Ring!</span>
+          </h1>
+
+          <p class="tagline-banner">
+            <span>Small robot. Big bounce.</span>
+          </p>
+
+          <p class="hero-lead">
             Nine-year-old <strong>Milo Vance</strong> finds a dusty little robot hiding behind the school tubas. It is short. It is patched. It trips over its own feet. Now Milo and <strong>Patch</strong> have one week to get ready for the Oakwood Junior Ring-Bot Cup—against <strong>Boomhammer</strong>, the biggest bot in town!
           </p>
 
           <div class="cta-row">
-            <a id="amazon-paperback-cta" href="#free-pack" class="btn btn-primary">
+            <a id="amazon-paperback-cta" href="#free-pack" class="btn btn-flame">
               Coming Soon on Amazon (Paperback &amp; Kindle)
             </a>
-            <a id="amazon-kindle-cta" href="#free-pack" class="btn btn-outline" hidden>
+            <a id="amazon-kindle-cta" href="#free-pack" class="btn btn-cobalt" hidden>
               Get Kindle eBook
             </a>
-            <a href="#free-pack" class="btn btn-accent">
+            <a href="#free-pack" class="btn btn-outline-dark">
               Get Free Ring-Bot Activity Pack
             </a>
           </div>
 
-          <ul class="highlights" aria-label="Book highlights">
-            <li><span class="dot" aria-hidden="true"></span>Ages 6–9 &bull; Grades 1–3</li>
-            <li><span class="dot" aria-hidden="true"></span>10 Fast, Funny Chapters</li>
-            <li><span class="dot" aria-hidden="true"></span>17 B&amp;W Illustrations</li>
-            <li><span class="dot" aria-hidden="true"></span>Milo's STEM Notebook Inside</li>
+          <!-- 4-Cell Arena Telemetry Highlights -->
+          <ul class="telemetry-grid" aria-label="Book highlights">
+            <li class="telemetry-cell">
+              <span class="telemetry-kicker">READERS</span>
+              <strong>Ages 6&ndash;9 &bull; Grades 1&ndash;3</strong>
+            </li>
+            <li class="telemetry-cell">
+              <span class="telemetry-kicker">PACING</span>
+              <strong>10 Fast, Funny Chapters</strong>
+            </li>
+            <li class="telemetry-cell">
+              <span class="telemetry-kicker">ARTWORK</span>
+              <strong>17 B&amp;W Illustrations</strong>
+            </li>
+            <li class="telemetry-cell">
+              <span class="telemetry-kicker">BONUS</span>
+              <strong>Milo's STEM Notebook Inside</strong>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Inside the Book -->
-    <section id="preview" class="preview-section">
+    <!-- CHAPTER 2: "Peek Inside" Graphic-Novel Spreads (Daylight Surface) -->
+    <section id="preview" class="section-daylight preview-section" aria-labelledby="preview-title">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Peek Inside</span>
-          <h2>Built for Reluctant Readers &amp; Young Inventors</h2>
-          <p>
-            Short, punchy chapters with lively black-and-white illustrations, "How Patch Works" diagrams, Meet the Bots cards, and a hands-on STEM idea at the end of every chapter.
+        <div class="section-header-split reveal">
+          <div>
+            <span class="mono-eyebrow">PEEK INSIDE // CHAPTER ART</span>
+            <h2 id="preview-title" class="section-heading">
+              Built for Reluctant Readers &amp; Young Inventors
+            </h2>
+          </div>
+          <p class="section-subcopy">
+            Short, punchy chapters with lively black-and-white illustrations, &ldquo;How Patch Works&rdquo; diagrams, Meet the Bots cards, and a hands-on STEM idea at the end of every chapter. Click any panel to zoom in.
           </p>
         </div>
 
-        <div class="preview-grid">
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-01.webp"
-                alt="Illustration of Patch and Milo getting ready"
-                width="800"
-                height="600"
-                loading="lazy"
-              />
-            </div>
-            <h3>Meet Patch</h3>
-            <p>Pogo-stick legs, a saucepan shoulder guard, and one loose wire that could change everything.</p>
+        <!-- Scene Filter Chips -->
+        <div class="scene-filter-bar reveal" role="tablist" aria-label="Filter interior illustrations">
+          <button class="filter-chip is-active" type="button" role="tab" aria-selected="true" data-scene="all">
+            All Scenes (3)
+          </button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-scene="meet-patch">
+            01 &middot; Meet Patch
+          </button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-scene="workshop">
+            02 &middot; Workshop Training
+          </button>
+          <button class="filter-chip" type="button" role="tab" aria-selected="false" data-scene="tournament">
+            03 &middot; Ring-Bot Cup
+          </button>
+        </div>
+
+        <!-- Graphic-Novel Panel Cards -->
+        <div class="comic-grid" id="comic-grid">
+          <article class="comic-card reveal" data-scene="meet-patch" data-index="0">
+            <button class="comic-card-btn" type="button" aria-label="Zoom illustration: Meet Patch">
+              <div class="comic-card-bar">
+                <span class="comic-panel-tag">PANEL 01 // THE DISCOVERY</span>
+                <span class="comic-zoom-pill" aria-hidden="true">ZOOM +</span>
+              </div>
+              <div class="comic-art-frame">
+                <img
+                  src="assets/preview-01.webp"
+                  alt="Illustration of Patch and Milo getting ready"
+                  class="comic-img"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="comic-card-body">
+                <h3 class="comic-title">Meet Patch</h3>
+                <p class="comic-caption">
+                  Pogo-stick legs, a saucepan shoulder guard, and one loose wire that could change everything.
+                </p>
+              </div>
+            </button>
           </article>
 
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-02.webp"
-                alt="Illustration from Milo's workshop training"
-                width="800"
-                height="600"
-                loading="lazy"
-              />
-            </div>
-            <h3>Workshop Training</h3>
-            <p>Milo and Grandpa Walt turn everyday scrap parts into clever inventions and training drills.</p>
+          <article class="comic-card reveal" data-scene="workshop" data-index="1">
+            <button class="comic-card-btn" type="button" aria-label="Zoom illustration: Workshop Training">
+              <div class="comic-card-bar">
+                <span class="comic-panel-tag">PANEL 02 // SCRAP-BUILT</span>
+                <span class="comic-zoom-pill" aria-hidden="true">ZOOM +</span>
+              </div>
+              <div class="comic-art-frame">
+                <img
+                  src="assets/preview-02.webp"
+                  alt="Illustration from Milo's workshop training"
+                  class="comic-img"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="comic-card-body">
+                <h3 class="comic-title">Workshop Training</h3>
+                <p class="comic-caption">
+                  Milo and Grandpa Walt turn everyday scrap parts into clever inventions and training drills.
+                </p>
+              </div>
+            </button>
           </article>
 
-          <article class="preview-card">
-            <div class="preview-img-wrap">
-              <img
-                src="assets/preview-03.webp"
-                alt="Illustration from the Oakwood Junior Ring-Bot Cup"
-                width="800"
-                height="600"
-                loading="lazy"
-              />
-            </div>
-            <h3>Step. Duck. Bounce. TAP!</h3>
-            <p>Big laughs, underdog tournament excitement, and a heartwarming story about getting back up.</p>
+          <article class="comic-card reveal" data-scene="tournament" data-index="2">
+            <button class="comic-card-btn" type="button" aria-label="Zoom illustration: Step. Duck. Bounce. TAP!">
+              <div class="comic-card-bar">
+                <span class="comic-panel-tag">PANEL 03 // TOURNAMENT DAY</span>
+                <span class="comic-zoom-pill" aria-hidden="true">ZOOM +</span>
+              </div>
+              <div class="comic-art-frame">
+                <img
+                  src="assets/preview-03.webp"
+                  alt="Illustration from the Oakwood Junior Ring-Bot Cup"
+                  class="comic-img"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+              </div>
+              <div class="comic-card-body">
+                <h3 class="comic-title">Step. Duck. Bounce. TAP!</h3>
+                <p class="comic-caption">
+                  Big laughs, underdog tournament excitement, and a heartwarming story about getting back up.
+                </p>
+              </div>
+            </button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Free Printable Activity Pack -->
-    <section id="free-pack" class="freebie-section">
-      <div class="container">
-        <div class="freebie-card">
-          <div class="freebie-copy">
-            <span class="eyebrow">Free Printable Gift for Kids &amp; Classrooms</span>
-            <h2>Download the Free Ring-Bot Activity Pack</h2>
-            <p>
-              Get 3 printable US Letter pages right now: 2 illustrated coloring &amp; story sheets with Milo's Notebook challenges + a <strong>"Design Your Own Ring-Bot!"</strong> blueprint sheet—plus get notified when Book 2 launches!
-            </p>
+    <!-- CHAPTER 3: Tale of the Tape & Parent/STEM Blueprint Band (Cobalt Surface) -->
+    <section id="specs" class="section-blueprint" aria-labelledby="specs-title">
+      <div class="container specs-grid">
+        <!-- Robot Matchup Scoreboard -->
+        <div class="matchup-board reveal">
+          <div class="board-header">
+            <span class="board-badge">MAIN EVENT // OAKWOOD JUNIOR CUP</span>
+            <h2 id="specs-title" class="board-title">Tale of the Tape</h2>
           </div>
 
-          <form id="freebie-form" class="freebie-form" novalidate>
-            <div class="input-group">
-              <label for="email-input" class="sr-only">Parent or teacher email address</label>
-              <input
-                id="email-input"
-                name="email"
-                type="email"
-                placeholder="parent@example.com"
-                autocomplete="email"
-                required
-              />
-              <button id="submit-btn" type="submit" class="btn btn-accent">
-                Unlock Free PDF
-              </button>
+          <div class="fighters-row">
+            <div class="fighter-box fighter-patch">
+              <span class="fighter-corner">UNDERDOG CHALLENGER</span>
+              <h3 class="fighter-name">PATCH</h3>
+              <ul class="fighter-stats">
+                <li><strong>Chassis:</strong> Scrap-patched steel &amp; heart plate</li>
+                <li><strong>Mobility:</strong> Twin pogo-spring legs</li>
+                <li><strong>Armor:</strong> Kitchen saucepan shoulder guard</li>
+                <li><strong>Combo:</strong> Step. Duck. Bounce. TAP!</li>
+              </ul>
             </div>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-            <p class="micro-note">For parents &amp; teachers. No spam ever — unsubscribe anytime.</p>
-          </form>
 
-          <div id="download-box" class="download-box" hidden>
-            <div class="download-icon" aria-hidden="true">&#10003;</div>
-            <div>
-              <h3>Your Ring-Bot Activity Pack is ready!</h3>
-              <p>Click below to download your 3-page printable PDF (US Letter, 8.5&Prime; &times; 11&Prime;).</p>
-              <a
-                id="download-pdf-link"
-                href="assets/patch-milo-activity-pack.pdf"
-                download="Patch-and-Milo-Free-Ring-Bot-Activity-Pack.pdf"
-                class="btn btn-primary"
+            <div class="vs-medallion" aria-hidden="true">VS</div>
+
+            <div class="fighter-box fighter-rival">
+              <span class="fighter-corner">TOWN HEAVYWEIGHT</span>
+              <h3 class="fighter-name">BOOMHAMMER</h3>
+              <ul class="fighter-stats">
+                <li><strong>Chassis:</strong> Full-plate industrial iron</li>
+                <li><strong>Size:</strong> Biggest ring-bot in Oakwood</li>
+                <li><strong>Gear:</strong> Reinforced mega-battering gloves</li>
+                <li><strong>Weakness:</strong> Tiny bots that never quit</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parent & Classroom Ledger -->
+        <div class="ledger-panel reveal">
+          <span class="mono-eyebrow mono-eyebrow-light">FOR PARENTS, TEACHERS &amp; LIBRARIANS</span>
+          <h3 class="ledger-heading">Why Young Readers Devour Every Chapter</h3>
+          <dl class="spec-list">
+            <div class="spec-item">
+              <dt>Target Age &amp; Grade</dt>
+              <dd>Ages 6&ndash;9 &bull; Grades 1&ndash;3 (Read-aloud or solo reading)</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Chapter Pacing</dt>
+              <dd>10 fast, funny chapters built for momentum &amp; confidence</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Visual Support</dt>
+              <dd>17 black-and-white scenes, bot cards &amp; cutaway diagrams</dd>
+            </div>
+            <div class="spec-item">
+              <dt>STEM Tie-In</dt>
+              <dd>Milo's STEM Notebook &amp; hands-on invention ideas after chapters</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Editions</dt>
+              <dd>Trade Paperback &amp; Kindle eBook</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: Free Printable Ring-Bot Activity Pack (Pageclip Preserved) -->
+    <section id="free-pack" class="section-daylight freebie-section" aria-labelledby="freebie-title">
+      <div class="container">
+        <div class="vault-card reveal">
+          <div class="vault-stripe" aria-hidden="true"></div>
+          <div class="vault-grid">
+            <div class="vault-copy">
+              <span class="mono-eyebrow">FREE PRINTABLE GIFT FOR KIDS &amp; CLASSROOMS</span>
+              <h2 id="freebie-title" class="section-heading">
+                Download the Free Ring-Bot Activity Pack
+              </h2>
+              <p class="vault-desc">
+                Get 3 printable US Letter pages right now: 2 illustrated coloring &amp; story sheets with Milo's Notebook challenges + a <strong>&ldquo;Design Your Own Ring-Bot!&rdquo;</strong> blueprint sheet—plus get notified when Book 2 launches!
+              </p>
+
+              <ul class="pack-perks" aria-label="Included in the free PDF">
+                <li>
+                  <span class="perk-check" aria-hidden="true">&#10003;</span>
+                  <span>2 Illustrated Coloring &amp; Story Sheets</span>
+                </li>
+                <li>
+                  <span class="perk-check" aria-hidden="true">&#10003;</span>
+                  <span>Milo's STEM Notebook Challenges</span>
+                </li>
+                <li>
+                  <span class="perk-check" aria-hidden="true">&#10003;</span>
+                  <span>&ldquo;Design Your Own Ring-Bot!&rdquo; Blueprint</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="vault-form-col">
+              <form
+                id="freebie-form"
+                class="freebie-form"
+                action="https://send.pageclip.co/jLoMRjA5NPiFowjvqPvrXEUGdeQmrTWJ"
+                method="post"
+                novalidate
               >
-                Download 3-Page Activity Pack (PDF)
-              </a>
+                <label for="email-input" class="form-label">Parent or teacher email</label>
+                <div class="input-group">
+                  <input
+                    id="email-input"
+                    name="email"
+                    type="email"
+                    placeholder="parent@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <button id="submit-btn" type="submit" class="btn btn-flame">
+                    Unlock Free PDF
+                  </button>
+                </div>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                <p class="micro-note">For parents &amp; teachers. No spam ever — unsubscribe anytime.</p>
+              </form>
+
+              <div id="download-box" class="download-box" hidden>
+                <div class="download-icon" aria-hidden="true">&#10003;</div>
+                <div class="download-content">
+                  <h3>Your Ring-Bot Activity Pack is ready!</h3>
+                  <p>Click below to download your 3-page printable PDF (US Letter, 8.5&Prime; &times; 11&Prime;).</p>
+                  <a
+                    id="download-pdf-link"
+                    href="assets/patch-milo-activity-pack.pdf"
+                    download="Patch-and-Milo-Free-Ring-Bot-Activity-Pack.pdf"
+                    class="btn btn-cobalt"
+                  >
+                    Download 3-Page Activity Pack (PDF)
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- About & Book 2 Teaser -->
-    <section id="about" class="about-section">
+    <!-- CHAPTER 5: About Bram Holloway & Book 2 Teaser -->
+    <section id="about" class="about-section" aria-labelledby="about-title">
       <div class="container about-grid">
-        <div class="about-card">
-          <span class="eyebrow">About the Author</span>
-          <h2>Hi, I'm Bram Holloway</h2>
-          <p>
-            I write funny, fast-paced illustrated chapter books for kids ages 6–9 who love tinkering, sports, and underdog stories. Whether read aloud at bedtime or tackled solo as a first chapter book, every story is designed to turn reluctant readers into excited page-turners.
+        <div class="about-card reveal">
+          <span class="mono-eyebrow">ABOUT THE AUTHOR</span>
+          <h2 id="about-title" class="section-heading-sm">Hi, I'm Bram Holloway</h2>
+          <p class="about-body">
+            I write funny, fast-paced illustrated chapter books for kids ages 6&ndash;9 who love tinkering, sports, and underdog stories. Whether read aloud at bedtime or tackled solo as a first chapter book, every story is designed to turn reluctant readers into excited page-turners.
           </p>
         </div>
 
-        <div class="teaser-card">
-          <span class="series-badge">Coming Soon</span>
-          <h3>Book 2 in Patch &amp; Milo: Ring-Bot Champs</h3>
-          <p>
+        <aside class="teaser-card reveal" aria-labelledby="teaser-title">
+          <span class="teaser-pill">COMING SOON // ROUND 02</span>
+          <h3 id="teaser-title" class="teaser-heading">
+            Book 2 in Patch &amp; Milo: Ring-Bot Champs
+          </h3>
+          <p class="teaser-body">
             A brand-new tournament, new rival bots, and bigger workshop inventions are already in the works! Join the free activity pack list above to hear when Book 2 hits the ring.
           </p>
-          <a href="#free-pack" class="text-link">Get notified on launch day &rarr;</a>
-        </div>
+          <a href="#free-pack" class="teaser-link">Get notified on launch day &rarr;</a>
+        </aside>
       </div>
     </section>
   </main>
 
+  <!-- Arena Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <p class="footer-title">Bram Holloway</p>
+        <p class="footer-sub">Patch &amp; Milo: Ring-Bot Champs &middot; Illustrated Robot-Sports Chapter Books for Ages 6&ndash;9.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#book">The Book</a>
+        <a href="#preview">Peek Inside</a>
+        <a href="#specs">Arena Specs</a>
+        <a href="#free-pack">Free Activity Pack</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
       <p class="footer-copy">&copy; 2026 Bram Holloway. All rights reserved.</p>
       <p class="footer-privacy">
         Emails are only used for free printable activity packs and new book launches — never shared or sold.
       </p>
     </div>
   </footer>
+
+  <!-- Graphic-Novel Scene Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="scene-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-panel" role="document">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-tag" id="lightbox-tag">PANEL 01 // THE DISCOVERY</span>
+          <h3 class="lightbox-title" id="lightbox-title">Meet Patch</h3>
+        </div>
+        <button class="icon-btn" type="button" aria-label="Close illustration preview" data-lightbox-close>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="assets/preview-01.webp" alt="" width="800" height="600" />
+      </div>
+
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-controls">
+          <button class="icon-btn" type="button" id="lightbox-prev" aria-label="Previous illustration">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+          <button class="icon-btn" type="button" id="lightbox-next" aria-label="Next illustration">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
